@@ -1,0 +1,126 @@
+body {
+            font-family: 'Arial', sans-serif;
+        }
+        h1 {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff1e1e;
+        }
+        h2 {
+            margin-top: 20px;
+        }
+        #mission-statement {
+            color: #324ecd;
+            text-align: center;
+        }
+        #upcoming-events {
+            color: #FFA07A;
+            background-color: #FFFFE0;
+            text-align: center;
+        }
+        #contact {
+            color: #20B2AA;
+        }
+        .outdoor {
+            background-color: #AFEEEE;
+            padding: 5px;
+        }
+        .date {
+            font-weight: bold;
+            color: rgb(255, 123, 0);
+        }
+        .section {
+            background-color: #f8f3f3;
+            padding: 10px;
+        }
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(120deg, #f8f3f3 60%, #e3eafc 100%);
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 2.2em;
+    color: #ff1e1e;
+    letter-spacing: 2px;
+}
+
+h2 {
+    margin-top: 30px;
+    font-size: 1.4em;
+    color: #324ecd;
+}
+
+p {
+    font-size: 1.1em;
+    color: #333;
+    margin: 10px 0 20px 0;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto 30px auto;
+    max-width: 400px;
+}
+
+li {
+    background: #fff;
+    margin: 10px 0;
+    padding: 12px 18px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(50, 78, 205, 0.08);
+    font-size: 1em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li.outdoor {
+    background-color: #AFEEEE;
+    border-left: 5px solid #20B2AA;
+}
+
+.date {
+    font-weight: bold;
+    color: #ff7b00;
+}
+
+.section {
+    background-color: #f8f3f3;
+    padding: 18px 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(32, 178, 170, 0.08);
+    max-width: 400px;
+    margin: 0 auto 30px auto;
+}
+
+#contact {
+    color: #20B2AA;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#mission-statement,
+#upcoming-events {
+    text-align: center !important;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.4em;
+    }
+    .section, ul {
+        max-width: 95vw;
+        padding: 10px;
+    }
+}
